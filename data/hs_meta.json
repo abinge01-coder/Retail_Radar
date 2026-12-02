@@ -1,12 +1,27 @@
 {
-  "generated_at": "2026-11-30T21:09:08.342558+00:00",
-  "meta_date": "2026-11-30",
+  "generated_at": "2026-12-02T05:38:32.664596+00:00",
+  "meta_date": "2026-12-02",
   "sources_checked": [
     "hearthstone.blizzard.com/news"
   ],
   "community_posts": [],
   "hsreplay_heroes": null,
   "patch_notes": [
+    {
+      "title": "Battlegrounds Season 15 Begins!&#160;",
+      "url": "https://hearthstone.blizzard.com/en-us/news",
+      "date": ""
+    },
+    {
+      "title": "New Battlegrounds Rewards Track&#160;",
+      "url": "https://hearthstone.blizzard.com/en-us/news",
+      "date": ""
+    },
+    {
+      "title": "Arena Update&#160;",
+      "url": "https://hearthstone.blizzard.com/en-us/news",
+      "date": ""
+    },
     {
       "title": "Battlegrounds Updates",
       "url": "https://hearthstone.blizzard.com/en-us/news",
@@ -29,21 +44,6 @@
     },
     {
       "title": "New Battlegrounds Rewards Track",
-      "url": "https://hearthstone.blizzard.com/en-us/news",
-      "date": ""
-    },
-    {
-      "title": "Battlegrounds Early Access Challenge (with Drops!)",
-      "url": "https://hearthstone.blizzard.com/en-us/news",
-      "date": ""
-    },
-    {
-      "title": "Arena Updates",
-      "url": "https://hearthstone.blizzard.com/en-us/news",
-      "date": ""
-    },
-    {
-      "title": "Hearthstone Updates",
       "url": "https://hearthstone.blizzard.com/en-us/news",
       "date": ""
     }
