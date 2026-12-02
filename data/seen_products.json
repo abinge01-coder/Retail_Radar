@@ -97992,7 +97992,574 @@
       "price": 88.2,
       "image_url": "https://cdn.shopify.com/s/files/1/0638/1561/4629/files/092226_DecEcomm_4260205102364_grey_2077_1.jpg?v=1796073486",
       "url": "https://evereve.com/products/cloud-9-fleece-jogger-heathergrey"
+    },
+    "faherty_8046006468677": {
+      "title": "All Day Trunk (6\") - Navy Golden Sunrays",
+      "first_seen": "2026-12-02T11:40:22.606144+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MSS2600-NGZ_All_Day_Trunk_6_OM_FULL_BODY_1_Web.jpg?v=1795467582",
+      "url": "https://www.fahertybrand.com/products/all-day-trunk-6-navy-golden-sunrays"
+    },
+    "faherty_8196782686277": {
+      "title": "Alpaca Turtleneck - Oatmeal Diamond Geo",
+      "first_seen": "2026-12-02T11:40:22.606277+00:00",
+      "price": 498.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MYH2614-ODG_Alpaca_Turtleneck_OM_FRONT_CROP_1_Web.jpg?v=1795010488",
+      "url": "https://www.fahertybrand.com/products/alpaca-turtleneck-oatmeal-diamond-geo"
+    },
+    "faherty_8046176010309": {
+      "title": "Alpaca Wool Hoodie - Ivory Sand Stripe",
+      "first_seen": "2026-12-02T11:40:22.606288+00:00",
+      "price": 398.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MYH2619-IZS_Alpaca_Wool_Hoodie_OM_FRONT_CROP_1_Web.jpg?v=1792354639",
+      "url": "https://www.fahertybrand.com/products/alpaca-wool-hoodie-ivory-sand-stripe"
+    },
+    "faherty_8196785832005": {
+      "title": "Biarritz One Piece - Blue Maplewood Batik",
+      "first_seen": "2026-12-02T11:40:22.606710+00:00",
+      "price": 148.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WSU2615-BMB_Biarritz_One_Piece_OM_DETAIL_2_Web.jpg?v=1794259303",
+      "url": "https://www.fahertybrand.com/products/biarritz-one-piece-blue-maplewood-batik"
+    },
+    "faherty_8196784619589": {
+      "title": "Chunky Crewneck Cardigan - Black",
+      "first_seen": "2026-12-02T11:40:22.607588+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WYS2731-BLK_Organic_Cotton_Crewneck_Cardigan_OM_EDITORIAL_1_Web.jpg?v=1793900971",
+      "url": "https://www.fahertybrand.com/products/chunky-crewneck-cardigan-black"
+    },
+    "faherty_8196785242181": {
+      "title": "Chunky Crewneck Cardigan - Paradise Blue",
+      "first_seen": "2026-12-02T11:40:22.607597+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WYS2731-PDA_Organic_Cotton_Crewneck_Cardigan_OM_FRONT_CROP_1_Web.jpg?v=1793900054",
+      "url": "https://www.fahertybrand.com/products/chunky-crewneck-cardigan-paradise-blue"
+    },
+    "faherty_8046246527045": {
+      "title": "Coastline Knit Shirt - Grey Sky Windowpane",
+      "first_seen": "2026-12-02T11:40:22.608389+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MXF2400-GYW_Coastline_Knit_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1795634426",
+      "url": "https://www.fahertybrand.com/products/coastline-knit-shirt-grey-sky-windowpane"
+    },
+    "faherty_8046249836613": {
+      "title": "Coastline Knit Shirt - North Beach Plaid",
+      "first_seen": "2026-12-02T11:40:22.608412+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MXF2400-NBX_Coastline_Knit_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1794836906",
+      "url": "https://www.fahertybrand.com/products/coastline-knit-shirt-north-beach-plaid"
+    },
+    "faherty_5468797319": {
+      "title": "Comfort Twill 5Pocket - Stone",
+      "first_seen": "2026-12-02T11:40:22.608551+00:00",
+      "price": 49.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/products/48475684066_02cbf19416_o.jpg?v=1759439437",
+      "url": "https://www.fahertybrand.com/products/comfort-twill-jean-stone"
+    },
+    "faherty_8046210744389": {
+      "title": "Costa Pique Shirt - Autumn Mahogany",
+      "first_seen": "2026-12-02T11:40:22.608602+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MXU2507-AMY_Costa_Pique_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1794511901",
+      "url": "https://www.fahertybrand.com/products/costa-pique-shirt-autumn-mahogany"
+    },
+    "faherty_8196781736005": {
+      "title": "Crystal Worl Raven Party Blanket - Raven Party",
+      "first_seen": "2026-12-02T11:40:22.608804+00:00",
+      "price": 328.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/HAH2605-AEY_Crystal_Worl_Raven_Party_Blanket_LD_DETAIL_1_Web.jpg?v=1793323281",
+      "url": "https://www.fahertybrand.com/products/crystal-worl-raven-party-blanket-raven-party"
+    },
+    "faherty_8352605700165": {
+      "title": "Crystal Worl Scarf - Ivory Deep Dive Orca",
+      "first_seen": "2026-12-02T11:40:22.608810+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/UAH2604-DDO_Crystal_Worl_Scarf_LD_FRONT_1_Web.jpg?v=1793326321",
+      "url": "https://www.fahertybrand.com/products/crystal-worl-scarf-ivory-cream"
+    },
+    "faherty_8196783308869": {
+      "title": "Crystal Worl Socks - Deep Dive Orca",
+      "first_seen": "2026-12-02T11:40:22.608816+00:00",
+      "price": 28.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/UAH2600-DDO_Crystal_Worl_Socks_LD_BACK_1_Web.jpg?v=1793320466",
+      "url": "https://www.fahertybrand.com/products/crystal-worl-socks-deep-dive-orca"
+    },
+    "faherty_8196784554053": {
+      "title": "Crystal Worl Socks - Raven Party",
+      "first_seen": "2026-12-02T11:40:22.608821+00:00",
+      "price": 28.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/UAH2602-AEY_Crystal_Worl_Socks_LD_BACK_1_Web.jpg?v=1793325296",
+      "url": "https://www.fahertybrand.com/products/crystal-worl-socks-raven-party"
+    },
+    "faherty_8196782653509": {
+      "title": "Crystal Worl Socks - Thunderbird",
+      "first_seen": "2026-12-02T11:40:22.608829+00:00",
+      "price": 28.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/UAH2601-UIB_Crystal_Worl_Socks_LD_BACK_1_Web.jpg?v=1793370247",
+      "url": "https://www.fahertybrand.com/products/crystal-worl-socks-thunderbird"
+    },
+    "faherty_8196781637701": {
+      "title": "Crystal Worl Thunderbird Blanket - Thunderbird",
+      "first_seen": "2026-12-02T11:40:22.608834+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/HAH2603-UIB_Crystal_Worl_Thunderbird_Blanket_LD_BACK_1_Web.jpg?v=1793324079",
+      "url": "https://www.fahertybrand.com/products/crystal-worl-thunderbird-blanket-thunderbird"
+    },
+    "faherty_8196782882885": {
+      "title": "Devin Dress - Blue Maplewood Batik",
+      "first_seen": "2026-12-02T11:40:22.609132+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WDU2633-BMB_Devin_Dress_OM_FRONT_FULL_BODY_1_Web.jpg?v=1793915654",
+      "url": "https://www.fahertybrand.com/products/devin-dress-blue-maplewood-batik"
+    },
+    "faherty_8046217592901": {
+      "title": "Donegal Crew Sweater - Cream Birdseye Marl",
+      "first_seen": "2026-12-02T11:40:22.609162+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MYH2604-RYM_Donegal_Crew_Sweater_OM_FRONT_CROP_1_Web.jpg?v=1792448879",
+      "url": "https://www.fahertybrand.com/products/donegal-crew-sweater-cream-birdseye-marl"
+    },
+    "faherty_8046218346565": {
+      "title": "Donegal Crew Sweater - Spruce Black Marl",
+      "first_seen": "2026-12-02T11:40:22.609176+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/PDP_Mens_12.jpg?v=1793741268",
+      "url": "https://www.fahertybrand.com/products/donegal-crew-sweater-spruce-black-marl"
+    },
+    "faherty_8046215397445": {
+      "title": "Donegal Crew Sweater - Wake Island",
+      "first_seen": "2026-12-02T11:40:22.609191+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/PDP_Mens_9.jpg?v=1793740442",
+      "url": "https://www.fahertybrand.com/products/donegal-crew-sweater-wake-island"
+    },
+    "faherty_8196784029765": {
+      "title": "Dune Cotton Gauze Laidback Short - Paradise Blue",
+      "first_seen": "2026-12-02T11:40:22.609425+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WBH2627-PDA_Dune_Cotton_Gauze_Laidback_Short_OM_FULL_BODY_1_Web.jpg?v=1793824368",
+      "url": "https://www.fahertybrand.com/products/dune-cotton-gauze-laidback-short-paradise-blue"
+    },
+    "faherty_8196784685125": {
+      "title": "Dune Cotton Gauze Laidback Short - White",
+      "first_seen": "2026-12-02T11:40:22.609432+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WBH2627-WHT_Dune_Cotton_Gauze_Laidback_Short_OM_FULL_BODY_1_Web.jpg?v=1794271671",
+      "url": "https://www.fahertybrand.com/products/dune-cotton-gauze-laidback-short-white"
+    },
+    "faherty_8196784750661": {
+      "title": "Dune Cotton Gauze Mina Dress - Sargasso Sea Stripe",
+      "first_seen": "2026-12-02T11:40:22.609455+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WDU2634-SSQ_Dune_Cotton_Gauze_Mina_Dress_OM_FRONT_FULL_BODY_1_Web.jpg?v=1793989972",
+      "url": "https://www.fahertybrand.com/products/dune-cotton-gauze-mina-dress-sargasso-sea-stripe"
+    },
+    "faherty_8047179825221": {
+      "title": "Fireside Fleece Parka - Alpine Clay Stripe",
+      "first_seen": "2026-12-02T11:40:22.610637+00:00",
+      "price": 348.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/PDP_Womens_10.jpg?v=1793742647",
+      "url": "https://www.fahertybrand.com/products/fireside-fleece-parka-alpine-clay-stripe"
+    },
+    "faherty_8047179989061": {
+      "title": "Fireside Fleece Parka - Sand Shell",
+      "first_seen": "2026-12-02T11:40:22.610645+00:00",
+      "price": 348.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WOH2607-DAL_Fireside_Fleece_Parka_OM_FRONT_CROP_1_Web.jpg?v=1794516420",
+      "url": "https://www.fahertybrand.com/products/fireside-fleece-parka-sand-shell"
+    },
+    "faherty_8196781932613": {
+      "title": "High Pile Fleece Robe - Alpine Clay Stripe",
+      "first_seen": "2026-12-02T11:40:22.611361+00:00",
+      "price": 298.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MAH2601-ACP_High_Pile_Fleece_Robe_OM_FULL_BODY_1_Web.jpg?v=1795118183",
+      "url": "https://www.fahertybrand.com/products/high-pile-fleece-robe-alpine-clay-stripe"
+    },
+    "faherty_8196785930309": {
+      "title": "Legend Lounge Half Zip Sweatshirt - Heathered Black Twill",
+      "first_seen": "2026-12-02T11:40:22.612956+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WKH2618-HBT_Legend_Lounge_Half_Zip_Sweatshirt_OM_FRONT_CROP_1_Web.jpg?v=1794282257",
+      "url": "https://www.fahertybrand.com/products/legend-lounge-half-zip-sweatshirt-heathered-black-twill-1"
+    },
+    "faherty_8196786618437": {
+      "title": "Legend Lounge Half Zip Sweatshirt - Off White",
+      "first_seen": "2026-12-02T11:40:22.612964+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WKH2618-OFW_Legend_Lounge_Half_Zip_Sweatshirt_OM_FRONT_CROP_1_Web.jpg?v=1794279436",
+      "url": "https://www.fahertybrand.com/products/legend-lounge-half-zip-sweatshirt-off-white-1"
+    },
+    "faherty_8047174418501": {
+      "title": "Legend Lounge Rugby Popover - Cabin Ridge Stripe",
+      "first_seen": "2026-12-02T11:40:22.612972+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/PDP_Womens_9.jpg?v=1793742554",
+      "url": "https://www.fahertybrand.com/products/legend-lounge-rugby-popover-cabin-ridge-stripe"
+    },
+    "faherty_8047175106629": {
+      "title": "Legend Lounge Rugby Popover - Pine Lodge Stripe",
+      "first_seen": "2026-12-02T11:40:22.612979+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WKH2615-PLK_Legend_Lounge_Rugby_Popover_OM_FRONT_CROP_1_Web.jpg?v=1793818839",
+      "url": "https://www.fahertybrand.com/products/legend-lounge-rugby-popover-pine-lodge-stripe"
+    },
+    "faherty_8196783374405": {
+      "title": "Legend Lounge Wide Leg Pant - Cabin Ridge Stripe",
+      "first_seen": "2026-12-02T11:40:22.612988+00:00",
+      "price": 158.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WBH2628-CNE_Legend_Lounge_Wide_Leg_Pant_OM_FULL_BODY_1_Web.jpg?v=1794512039",
+      "url": "https://www.fahertybrand.com/products/legend-lounge-wide-leg-pant-cabin-ridge-stripe"
+    },
+    "faherty_8196783865925": {
+      "title": "Legend Lounge Wide Leg Pant - Heathered Black Twill",
+      "first_seen": "2026-12-02T11:40:22.612995+00:00",
+      "price": 148.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WBH2628-HBT_Legend_Lounge_Wide_Leg_Pant_OM_FULL_BODY_1_Web.jpg?v=1794513044",
+      "url": "https://www.fahertybrand.com/products/legend-lounge-wide-leg-pant-heathered-black-twill-2"
+    },
+    "faherty_8196784291909": {
+      "title": "Legend Lounge Wide Leg Pant - Off White",
+      "first_seen": "2026-12-02T11:40:22.613003+00:00",
+      "price": 148.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WBH2628-OFW_Legend_Lounge_Wide_Leg_Pant_OM_FULL_BODY_1_Web.jpg?v=1793991291",
+      "url": "https://www.fahertybrand.com/products/legend-lounge-wide-leg-pant-off-white-2"
+    },
+    "faherty_8046247673925": {
+      "title": "Legend Sweater Shirt - Cypress Island Plaid",
+      "first_seen": "2026-12-02T11:40:22.613422+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MXC0002-CIP_Legend_Sweater_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1792782735",
+      "url": "https://www.fahertybrand.com/products/legend-sweater-shirt-cypress-island-plaid-1"
+    },
+    "faherty_8047155773509": {
+      "title": "Legend Sweater Shirt - Granite Hollow",
+      "first_seen": "2026-12-02T11:40:22.613517+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MXC0002-GAH_Legend_Sweater_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1794339919",
+      "url": "https://www.fahertybrand.com/products/legend-sweater-shirt-granite-hollow"
+    },
+    "faherty_8047154364485": {
+      "title": "Legend Sweater Shirt - Reed Lake Plaid",
+      "first_seen": "2026-12-02T11:40:22.613737+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MXC0002-EEL_Legend_Sweater_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1795633491",
+      "url": "https://www.fahertybrand.com/products/legend-sweater-shirt-reed-lake-plaid"
+    },
+    "faherty_8045980975173": {
+      "title": "Long-Sleeve Movement Pique Polo - Brown Peak Feeder",
+      "first_seen": "2026-12-02T11:40:22.614413+00:00",
+      "price": 128.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKH2600-BPX_Ls_Movement_Pique_Polo_OM_FRONT_CROP_1_Web.jpg?v=1795117710",
+      "url": "https://www.fahertybrand.com/products/ls-movement-pique-polo-brown-peak-feeder"
+    },
+    "faherty_8045981499461": {
+      "title": "Long-Sleeve Movement Polo - Twilight Night Stripe",
+      "first_seen": "2026-12-02T11:40:22.614490+00:00",
+      "price": 128.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKF2526-TNZ_Ls_Movement_Polo_OM_FRONT_CROP_1_Web.jpg?v=1795209651",
+      "url": "https://www.fahertybrand.com/products/ls-movement-polo-twilight-night-stripe"
+    },
+    "faherty_8196782194757": {
+      "title": "Moleskin Trucker Jacket - Coast Brown",
+      "first_seen": "2026-12-02T11:40:22.615333+00:00",
+      "price": 398.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MOH2625-COQ_Moleskin_Trucker_Jacket_OM_FRONT_CROP_1_Web.jpg?v=1795031944",
+      "url": "https://www.fahertybrand.com/products/moleskin-trucker-jacket-coast-brown"
+    },
+    "faherty_8046184955973": {
+      "title": "Movement Corduroy - Blue Sky Melange",
+      "first_seen": "2026-12-02T11:40:22.615502+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWH2602-LSM_Movement_Corduroy_OM_FRONT_CROP_1_Web.jpg?v=1794857047",
+      "url": "https://www.fahertybrand.com/products/movement-corduroy-blue-sky-melange"
+    },
+    "faherty_8046184300613": {
+      "title": "Movement Corduroy - Dark Wood Melange",
+      "first_seen": "2026-12-02T11:40:22.615509+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWH2602-DWM_Movement_Corduroy_OM_FRONT_CROP_1_Web.jpg?v=1794860151",
+      "url": "https://www.fahertybrand.com/products/movement-corduroy-dark-wood-melange"
+    },
+    "faherty_8046185578565": {
+      "title": "Movement Corduroy - Grey Rock Melange",
+      "first_seen": "2026-12-02T11:40:22.615517+00:00",
+      "price": 178.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWH2602-YRM_Movement_Corduroy_OM_FRONT_CROP_1_Web.jpg?v=1795116734",
+      "url": "https://www.fahertybrand.com/products/movement-corduroy-grey-rock-melange"
+    },
+    "faherty_8046252490821": {
+      "title": "Pointelle Bikini Underwear - White Black Grey",
+      "first_seen": "2026-12-02T11:40:22.617396+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WAF2602-WBG_Pointelle_Bikini_Underwear_3_pk_LD_BACK_1_Web.jpg?v=1792439384",
+      "url": "https://www.fahertybrand.com/products/pointelle-bikini-underwear-white-black-grey"
+    },
+    "faherty_8046251245637": {
+      "title": "Pointelle Brief Underwear - White Black Grey",
+      "first_seen": "2026-12-02T11:40:22.617404+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WAF2603-WBG_Pointelle_Brief_Underwear_3_pk_LD_FRONT_1_Web.jpg?v=1792610939",
+      "url": "https://www.fahertybrand.com/products/pointelle-brief-underwear-white-black-grey"
+    },
+    "faherty_8047179432005": {
+      "title": "Pointelle Camisole - Black",
+      "first_seen": "2026-12-02T11:40:22.617412+00:00",
+      "price": 58.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WKF2614-BLK_Pointelle_Camisole_LD_FRONT_1_Web.jpg?v=1793577628",
+      "url": "https://www.fahertybrand.com/products/pointelle-camisole-black"
+    },
+    "faherty_8047179530309": {
+      "title": "Pointelle Camisole - Light Grey Heather",
+      "first_seen": "2026-12-02T11:40:22.617420+00:00",
+      "price": 58.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WKF2614-LGH_Pointelle_Camisole_LD_FRONT_1_Web.jpg?v=1793416520",
+      "url": "https://www.fahertybrand.com/products/pointelle-camisole-light-grey-heather"
+    },
+    "faherty_8047179694149": {
+      "title": "Pointelle Camisole - White",
+      "first_seen": "2026-12-02T11:40:22.617429+00:00",
+      "price": 58.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WKF2614-WHT_Pointelle_Camisole_LD_DETAIL_1_Web.jpg?v=1793415672",
+      "url": "https://www.fahertybrand.com/products/pointelle-camisole-white"
+    },
+    "faherty_8196781965381": {
+      "title": "Range Down Vest - Coast Brown",
+      "first_seen": "2026-12-02T11:40:22.617512+00:00",
+      "price": 448.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MOH2410-COQ_Range_Down_Vest_OM_FRONT_CROP_1_Web.jpg?v=1795645484",
+      "url": "https://www.fahertybrand.com/products/range-down-vest-coast-brown"
+    },
+    "faherty_8045989986373": {
+      "title": "Range Fleece Lined Chore Coat - Dark Olive Heather",
+      "first_seen": "2026-12-02T11:40:22.617557+00:00",
+      "price": 348.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MOH2622-DOH_Range_Fleece_Lined_Chore_Coat_OM_FRONT_CROP_1_Web.jpg?v=1795028145",
+      "url": "https://www.fahertybrand.com/products/range-fleece-lined-chore-coat-dark-olive-heather"
+    },
+    "faherty_8045990215749": {
+      "title": "Range Fleece Lined Chore Coat - New Haven Houndstooth",
+      "first_seen": "2026-12-02T11:40:22.617564+00:00",
+      "price": 348.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MOH2622-NHH_Range_Fleece_Lined_Chore_Coat_OM_FRONT_CROP_1_Web.jpg?v=1795631229",
+      "url": "https://www.fahertybrand.com/products/range-fleece-lined-chore-coat-new-haven-houndstooth"
+    },
+    "faherty_8280733483077": {
+      "title": "Reef Slacktide Slipper - Greige",
+      "first_seen": "2026-12-02T11:40:22.617652+00:00",
+      "price": 45.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/UFH2699-GEI_Reef_Slacktide_Slipper_LD_FRONT_1_Web.jpg?v=1795555802",
+      "url": "https://www.fahertybrand.com/products/reef-slacktide-slipper-greige-1"
+    },
+    "faherty_8280733679685": {
+      "title": "Reef Slacktide Slipper - Ombre",
+      "first_seen": "2026-12-02T11:40:22.617660+00:00",
+      "price": 45.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/UFH2699-OMB_Reef_Slacktide_Slipper_LD_FRONT_1_Web.jpg?v=1793811806",
+      "url": "https://www.fahertybrand.com/products/reef-slacktide-slipper-ombre-1"
+    },
+    "faherty_8045992738885": {
+      "title": "Reserve Wool CPO - Olive Windowpane",
+      "first_seen": "2026-12-02T11:40:22.617907+00:00",
+      "price": 548.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MOH2618-OWX_Reserve_Wool_CPO_OM_FRONT_CROP_1_Web.jpg?v=1795210995",
+      "url": "https://www.fahertybrand.com/products/reserve-wool-cpo-olive-windowpane"
+    },
+    "faherty_8196783734853": {
+      "title": "Seascape Bottom - Blue Maplewood Batik",
+      "first_seen": "2026-12-02T11:40:22.618215+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/WSU2625-BMB_Seascape_Bottom_OM_EDITORIAL_1_Web.jpg?v=1794258469",
+      "url": "https://www.fahertybrand.com/products/faherty-x-quiksilver-seascape-bottom-blue-maplewood-batik"
+    },
+    "faherty_8046180696133": {
+      "title": "Short-Sleeve Embroidered Shirt - Navy Golden Sunrays",
+      "first_seen": "2026-12-02T11:40:22.618829+00:00",
+      "price": 248.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWH2609-NGZ_Ss_Embroidered_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1795116007",
+      "url": "https://www.fahertybrand.com/products/ss-embroidered-shirt-navy-golden-sunrays"
+    },
+    "faherty_8196784652357": {
+      "title": "Sienna Sundress - Blue Maplewood Batik",
+      "first_seen": "2026-12-02T11:40:22.619866+00:00",
+      "price": 228.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WDU2609-BMB_Sienna_Sundress_OM_FRONT_FULL_BODY_1_Web.jpg?v=1793827628",
+      "url": "https://www.fahertybrand.com/products/sienna-sundress-blue-maplewood-batik"
+    },
+    "faherty_8046192820293": {
+      "title": "Soft Twill Movement Shirt - Plum Birch Plaid",
+      "first_seen": "2026-12-02T11:40:22.619981+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWH2508-PBP_Soft_Twill_Movement_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1792441305",
+      "url": "https://www.fahertybrand.com/products/soft-twill-movement-shirt-plum-birch-plaid"
+    },
+    "faherty_8046194196549": {
+      "title": "Soft Twill Movement Shirt - Snowy Wood Plaid",
+      "first_seen": "2026-12-02T11:40:22.619995+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWH2508-SWQ_Soft_Twill_Movement_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1794861349",
+      "url": "https://www.fahertybrand.com/products/soft-twill-movement-shirt-snowy-wood-plaid"
+    },
+    "faherty_8196783603781": {
+      "title": "Soleil Top - Blue Maplewood Batik",
+      "first_seen": "2026-12-02T11:40:22.620041+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WSU2604-BMB_Soleil_Top_OM_FRONT_CROP_1_Web.jpg?v=1794261062",
+      "url": "https://www.fahertybrand.com/products/soleil-top-blue-maplewood-batik"
+    },
+    "faherty_8196783013957": {
+      "title": "Steven Paul Judd Zip Cardigan - Forest Thunderbird",
+      "first_seen": "2026-12-02T11:40:22.620444+00:00",
+      "price": 348.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MYH2621-FTB_Steven_Paul_Judd_Zip_Cardigan_OM_FRONT_CROP_1_Web.jpg?v=1796058137",
+      "url": "https://www.fahertybrand.com/products/steven-paul-judd-zip-cardigan-forest-thunderbird"
+    },
+    "faherty_8196784914501": {
+      "title": "Stretch Terry 5-Pocket Pant - Rain Cloud",
+      "first_seen": "2026-12-02T11:40:22.620962+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/MBF2440-RNC_Stretch_Terry_5pocket_OM_FULL_BODY_1_Web.jpg?v=1795572281",
+      "url": "https://www.fahertybrand.com/products/stretch-terry-5pocket-rain-cloud"
+    },
+    "faherty_8046223261765": {
+      "title": "Sunwashed Crewneck Sweater - Sunset Gold",
+      "first_seen": "2026-12-02T11:40:22.622083+00:00",
+      "price": 198.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MYF2313-UNG_Sunwashed_Crewneck_Sweater_OM_FRONT_CROP_1_Web.jpg?v=1794355132",
+      "url": "https://www.fahertybrand.com/products/sunwashed-crewneck-sweater-sunset-gold"
+    },
+    "faherty_8046205173829": {
+      "title": "Sunwashed Linen Shirt - Mill Falls Plaid",
+      "first_seen": "2026-12-02T11:40:22.622231+00:00",
+      "price": 148.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWU2611-MFX_Sunwashed_Linen_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1794513654",
+      "url": "https://www.fahertybrand.com/products/sunwashed-linen-shirt-mill-falls-plaid"
+    },
+    "faherty_8046207336517": {
+      "title": "Sunwashed Linen Shirt - Sage Leaf Stripe",
+      "first_seen": "2026-12-02T11:40:22.622252+00:00",
+      "price": 148.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWU2611-SLZ_Sunwashed_Linen_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1794508676",
+      "url": "https://www.fahertybrand.com/products/sunwashed-linen-shirt-sage-leaf-stripe"
+    },
+    "faherty_8046203273285": {
+      "title": "Sunwashed Linen Shirt - Sky Lake",
+      "first_seen": "2026-12-02T11:40:22.622260+00:00",
+      "price": 148.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWU2611-KYL_Sunwashed_Linen_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1794855663",
+      "url": "https://www.fahertybrand.com/products/sunwashed-linen-shirt-sky-lake"
+    },
+    "faherty_8196784586821": {
+      "title": "Sunwashed Organic Camp Tee - Sea Stripe",
+      "first_seen": "2026-12-02T11:40:22.622321+00:00",
+      "price": 78.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WKF2502-EIP_Sunwashed_Slub_Camp_Tee_OM_FRONT_CROP_1_Web.jpg?v=1794519705",
+      "url": "https://www.fahertybrand.com/products/sunwashed-slub-camp-tee-sea-stripe"
+    },
+    "faherty_8196785176645": {
+      "title": "Sunwashed Organic Camp Tee - Vivid Green Stripe",
+      "first_seen": "2026-12-02T11:40:22.622328+00:00",
+      "price": 78.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WKF2502-VGA_Sunwashed_Slub_Camp_Tee_OM_FRONT_CROP_1_Web.jpg?v=1794268550",
+      "url": "https://www.fahertybrand.com/products/sunwashed-slub-camp-tee-vivid-green-stripe"
+    },
+    "faherty_8343523033157": {
+      "title": "Sunwashed Organic Henley - Ridge Black",
+      "first_seen": "2026-12-02T11:40:22.622421+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKU2510-RIB_Sunwashed_Slub_Henley_OM_FRONT_CROP_1_Web.jpg?v=1796136926",
+      "url": "https://www.fahertybrand.com/products/sunwashed-slub-henley-ridge-black"
+    },
+    "faherty_8343523622981": {
+      "title": "Sunwashed Organic Henley - Spring Leaf",
+      "first_seen": "2026-12-02T11:40:22.622428+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKU2510-SEJ_Sunwashed_Slub_Henley_OM_FRONT_CROP_1_Web.jpg?v=1796136865",
+      "url": "https://www.fahertybrand.com/products/sunwashed-slub-henley-spring-leaf"
+    },
+    "faherty_8343524474949": {
+      "title": "Sunwashed Organic Henley - Summer Lake",
+      "first_seen": "2026-12-02T11:40:22.622435+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKU2510-SLX_Sunwashed_Slub_Henley_OM_FRONT_CROP_1_Web.jpg?v=1796136730",
+      "url": "https://www.fahertybrand.com/products/sunwashed-slub-henley-summer-lake"
+    },
+    "faherty_8343525195845": {
+      "title": "Sunwashed Organic Henley - Sun Rose",
+      "first_seen": "2026-12-02T11:40:22.622442+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKU2510-SNX_Sunwashed_Slub_Henley_OM_FRONT_CROP_1_Web.jpg?v=1795197372",
+      "url": "https://www.fahertybrand.com/products/sunwashed-slub-henley-sun-rose"
+    },
+    "faherty_8196784128069": {
+      "title": "Sunwashed Organic Tank Dress - Mood Indigo Stripe",
+      "first_seen": "2026-12-02T11:40:22.622787+00:00",
+      "price": 118.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WDH2623-MSZ_Sunwashed_Slub_Tank_Dress_OM_FRONT_FULL_BODY_1_Web.jpg?v=1794264259",
+      "url": "https://www.fahertybrand.com/products/sunwashed-slub-tank-dress-mood-indigo-stripe"
+    },
+    "faherty_8045986971717": {
+      "title": "Sunwashed Regenerative Tee - Autumn Mahogany",
+      "first_seen": "2026-12-02T11:40:22.622946+00:00",
+      "price": 68.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKS2501-AMY_Sunwashed_Tee_OM_FRONT_CROP_1_Web.jpg?v=1795208423",
+      "url": "https://www.fahertybrand.com/products/sunwashed-tee-autumn-mahogany"
+    },
+    "faherty_8045988970565": {
+      "title": "Sunwashed Regenerative Tee - Denali Blue",
+      "first_seen": "2026-12-02T11:40:22.623038+00:00",
+      "price": 68.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKS2501-DLB_Sunwashed_Tee_OM_FRONT_CROP_1_Web.jpg?v=1794864384",
+      "url": "https://www.fahertybrand.com/products/sunwashed-tee-denali-blue"
+    },
+    "faherty_8045994115141": {
+      "title": "Sunwashed Regenerative Tee - Ridge Black",
+      "first_seen": "2026-12-02T11:40:22.623200+00:00",
+      "price": 68.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MKS2501-RIB_Sunwashed_Tee_OM_FRONT_CROP_1_Web.jpg?v=1795655897",
+      "url": "https://www.fahertybrand.com/products/sunwashed-tee-ridge-black"
+    },
+    "faherty_8046009778245": {
+      "title": "The Movement Shirt - Edmonds Shadow Plaid",
+      "first_seen": "2026-12-02T11:40:22.624180+00:00",
+      "price": 168.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MWC0082-EZP_The_Movement_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1795117926",
+      "url": "https://www.fahertybrand.com/products/the-movement-shirt-edmonds-shadow-plaid"
+    },
+    "faherty_8196784226373": {
+      "title": "Throwback Crewneck - Retro Vivid Green",
+      "first_seen": "2026-12-02T11:40:22.624442+00:00",
+      "price": 158.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WYH2627-RVJ_Throwback_Crewneck_OM_FRONT_CROP_1_Web.jpg?v=1794320126",
+      "url": "https://www.fahertybrand.com/products/throwback-crewneck-retro-vivid-green"
+    },
+    "faherty_8196783636549": {
+      "title": "Vintage Marl Sweater (New York) - Navy Night Marl",
+      "first_seen": "2026-12-02T11:40:22.625864+00:00",
+      "price": 248.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_MYH2613-NNM_Vintage_Marl_Sweater_New_York_OM_FRONT_CROP_1_Web.jpg?v=1794354595",
+      "url": "https://www.fahertybrand.com/products/vintage-marl-sweater-new-york-navy-night-marl"
+    },
+    "faherty_8196785274949": {
+      "title": "Vintage Marled Beanie - Bright Navy",
+      "first_seen": "2026-12-02T11:40:22.625869+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/YC0381-412_Vintage_Marled_Beanie_LD_FRONT_1_Web.jpg?v=1793370911",
+      "url": "https://www.fahertybrand.com/products/vintage-marled-beanie-bright-navy"
+    },
+    "faherty_8196785111109": {
+      "title": "Vintage Marled Beanie - Brown",
+      "first_seen": "2026-12-02T11:40:22.625875+00:00",
+      "price": 98.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/YC0381-200_Vintage_Marled_Beanie_LD_BACK_1_Web.jpg?v=1793327508",
+      "url": "https://www.fahertybrand.com/products/vintage-marled-beanie-brown"
+    },
+    "faherty_8196785668165": {
+      "title": "Vintage Marled Scarf - Brown",
+      "first_seen": "2026-12-02T11:40:22.625894+00:00",
+      "price": 148.0,
+      "image_url": "https://cdn.shopify.com/s/files/1/0359/8357/files/YC0382-200_Vintage_Marled_Scarf_LD_FRONT_1_Web.jpg?v=1793328174",
+      "url": "https://www.fahertybrand.com/products/vintage-marled-scarf-brown"
     }
   },
-  "last_run": "2026-12-01T03:41:26.009629+00:00"
+  "last_run": "2026-12-02T11:40:25.786072+00:00"
 }
