@@ -1,16 +1,6 @@
 {
   "emails": [
     {
-      "sent_at": "2026-10-07T19:17:04.161852+00:00",
-      "new_count": 144,
-      "by_retailer": {
-        "Faherty Brand": 99,
-        "Evereve": 32,
-        "Buttercloth": 13
-      },
-      "total_scanned": 7651
-    },
-    {
       "sent_at": "2026-10-08T19:13:16.825886+00:00",
       "new_count": 38,
       "by_retailer": {
@@ -439,6 +429,14 @@
         "Faherty Brand": 1
       },
       "total_scanned": 8521
+    },
+    {
+      "sent_at": "2026-12-05T21:13:32.662141+00:00",
+      "new_count": 1,
+      "by_retailer": {
+        "Faherty Brand": 1
+      },
+      "total_scanned": 8522
     }
   ]
 }
