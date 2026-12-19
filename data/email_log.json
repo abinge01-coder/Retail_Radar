@@ -1,14 +1,6 @@
 {
   "emails": [
     {
-      "sent_at": "2026-10-19T19:10:58.124046+00:00",
-      "new_count": 16,
-      "by_retailer": {
-        "Evereve": 16
-      },
-      "total_scanned": 7825
-    },
-    {
       "sent_at": "2026-10-20T17:52:02.317272+00:00",
       "new_count": 9,
       "by_retailer": {
@@ -435,6 +427,14 @@
         "Evereve": 1
       },
       "total_scanned": 8612
+    },
+    {
+      "sent_at": "2026-12-19T17:30:52.077771+00:00",
+      "new_count": 15,
+      "by_retailer": {
+        "Evereve": 15
+      },
+      "total_scanned": 8626
     }
   ]
 }
