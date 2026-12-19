@@ -1,12 +1,17 @@
 {
-  "generated_at": "2026-12-18T14:51:35.981436+00:00",
-  "meta_date": "2026-12-18",
+  "generated_at": "2026-12-19T13:59:18.970848+00:00",
+  "meta_date": "2026-12-19",
   "sources_checked": [
     "hearthstone.blizzard.com/news"
   ],
   "community_posts": [],
   "hsreplay_heroes": null,
   "patch_notes": [
+    {
+      "title": "Hearthstone Esports in 2027",
+      "url": "https://hearthstone.blizzard.com/en-us/news",
+      "date": ""
+    },
     {
       "title": "Hearthstone Updates",
       "url": "https://hearthstone.blizzard.com/en-us/news",
@@ -39,11 +44,6 @@
     },
     {
       "title": "Hero Updates",
-      "url": "https://hearthstone.blizzard.com/en-us/news",
-      "date": ""
-    },
-    {
-      "title": "Battlegrounds",
       "url": "https://hearthstone.blizzard.com/en-us/news",
       "date": ""
     }
