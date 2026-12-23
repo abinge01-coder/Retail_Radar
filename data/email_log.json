@@ -1,15 +1,6 @@
 {
   "emails": [
     {
-      "sent_at": "2026-10-23T17:49:00.966119+00:00",
-      "new_count": 16,
-      "by_retailer": {
-        "Evereve": 13,
-        "Faherty Brand": 3
-      },
-      "total_scanned": 7816
-    },
-    {
       "sent_at": "2026-10-24T16:29:42.033481+00:00",
       "new_count": 5,
       "by_retailer": {
@@ -434,6 +425,14 @@
         "Evereve": 11
       },
       "total_scanned": 8655
+    },
+    {
+      "sent_at": "2026-12-23T19:31:29.052650+00:00",
+      "new_count": 25,
+      "by_retailer": {
+        "Evereve": 25
+      },
+      "total_scanned": 8685
     }
   ]
 }
